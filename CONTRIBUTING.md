@@ -8,8 +8,9 @@ contributing guide of its own.
 - Changes to the specification: an [AWP Enhancement Proposal](https://github.com/agenticworkflowprotocol/agenticworkflowprotocol.org/blob/main/docs/aep-process.md).
 - Commits use [Conventional Commits](https://www.conventionalcommits.org/) and are signed off
   under the [Developer Certificate of Origin](https://developercertificate.org/) (`git commit -s`).
-- A change to the specification, a schema or the conformance material comes with matching pull
-  requests to [`awp-validator`](https://github.com/agenticworkflowprotocol/awp-validator) and [`awp-editor`](https://github.com/agenticworkflowprotocol/awp-editor); this is part of the
+- The reference validator and the editor live in the repository of the specification
+  (`packages/validator`, `packages/editor`). A change to the specification, a schema or the
+  conformance material makes both work with it in the same pull request; this is part of the
   [Code of Conduct](https://github.com/agenticworkflowprotocol/agenticworkflowprotocol.org/blob/main/CODE_OF_CONDUCT.md#responsibility-for-the-whole-project).
 - Every repository runs its tests with `npm test`; please run them before opening a pull request.
 
